@@ -282,12 +282,14 @@ Potential extensions of this project include:
 
 ## Citation
 
-Kreizenbeck, C. (2026). *Storm Pulse Through the Austin Creek Watershed: Length-Based Hydrological Routing Through a Synthetic Stream Network*. GEOG 576 Graduate Hydrology GIS Final Project.
+Kreizenbeck, C. (2026). *Storm Pulse Through the Austin Creek Watershed: Length-Based Hydrological Routing Through a Synthetic Stream Network*. Version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.25265581
 
 GitHub repository:
 https://github.com/coneair-max/austin-creek-storm-pulse
 
-Zenodo DOI: Pending archival publication.
+Zenodo DOI:
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25265581.svg)](https://doi.org/10.5281/zenodo.25265581)
+
 
 ## Acknowledgments
 
