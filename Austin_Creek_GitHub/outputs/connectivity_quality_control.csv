@@ -1,0 +1,2 @@
+"total_nodes","total_reaches","connected_components","no_cycles","headwater_nodes","headwater_reaches","outlet_nodes","outlet_reaches","branching_nodes","nodes_reaching_outlet"
+9467,9466,1,TRUE,4735,4735,1,1,0,9467
