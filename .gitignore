@@ -1,0 +1,7 @@
+.RData
+.Rhistory
+.Rproj.user/
+.quarto/
+*.lock
+outputs/animation_frames/
+outputs/storm_pulse_state.csv
